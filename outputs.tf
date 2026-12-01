@@ -55,3 +55,7 @@ output "api_key" {
   description = "Created Default Functions API Key. Null unless export_api_key is enabled."
   sensitive   = true
 }
+output "app_service_plan_name" {
+value = module.serverfarm.name
+description = "Name of the created App Service Plan"
+}
